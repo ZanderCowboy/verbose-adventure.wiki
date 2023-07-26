@@ -1,1 +1,1 @@
-Welcome to the verbose-adventure wiki!
+## Welcome to the verbose-adventure wiki!
